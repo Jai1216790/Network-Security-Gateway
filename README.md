@@ -71,7 +71,7 @@ What You Need First
 - Nmap installed (sudo apt install nmap) to run test scans
 
 Step 1: Download the Project
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/Jai1216790/Network-Security-Gateway.git
 cd your-repo-name
 
 Step 2: Install Python Libraries
