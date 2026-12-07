@@ -57,7 +57,7 @@ Network-Security-Gateway/
 
 ### 3. What Does It Look Like in Action?
 
-> Live Video Demo: [Watch the full system walkthrough and live Nmap attack test on LinkedIn](https://lnkd.in/p/dkgswVg6)
+> Live Video Demo: Watch the full system walkthrough and live Firewall, IDS & IPS defense demo on LinkedIn](https://lnkd.in/p/dkgswVg6)
 
 What you will see in the demo:
 - Starting the Flask security engine and Scapy packet sniffer on Ubuntu WSL.
