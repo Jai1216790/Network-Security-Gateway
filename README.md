@@ -40,6 +40,8 @@ Tech Stack
 | Attack Testing | Nmap (nmap -sS) |
 
 Project Files
+
+```text
 network-security-gateway/
 ├── main.py                # Flask backend, 3-layer security engine, and API
 ├── packet_capture.py      # Scapy live packet sniffer and loop filter
@@ -47,7 +49,7 @@ network-security-gateway/
 ├── static/                # Dashboard JavaScript, Chart.js, and styles
 ├── requirements.txt       # Required Python libraries
 └── README.md              # Project overview and setup guide
-
+```
 ---
 
 3. What Does It Look Like in Action?
